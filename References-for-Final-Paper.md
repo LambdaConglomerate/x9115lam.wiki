@@ -1,5 +1,7 @@
 [A systematic review of software fault prediction studies (2009)](http://www.researchgate.net/profile/Banu_Diri/publication/223639092_A_systematic_review_of_software_fault_prediction_studies/links/02e7e52b29366994e8000000.pdf)
 
+[Cost-sensitive boosting neural networks for software defect prediction](http://www.researchgate.net/profile/Jun_Zheng4/publication/220214591_Cost-sensitive_boosting_neural_networks_for_software_defect_prediction/links/0912f51150c91e8dc6000000.pdf)
+
 [Towards Building a Universal Defect Prediction Model (2014)](http://fengzhang.bitbucket.org/publications/msr2014_universal_model.pdf)
 
 There seems to be almost a progression of papers that follow a similar formula over a few years, all are highly cited:
