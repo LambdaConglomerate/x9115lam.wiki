@@ -13,7 +13,6 @@ Ecological Inference Related papers:
 
 - [Method-level bug prediction (2012) Giger et al cited by 16](http://serg.aau.at/pub/MartinPinzger/Publications/Giger2012-methodlevel.pdf)
 
-[A systematic review of software fault prediction studies (2009)](http://www.researchgate.net/profile/Banu_Diri/publication/223639092_A_systematic_review_of_software_fault_prediction_studies/links/02e7e52b29366994e8000000.pdf)
 
 [Cost-sensitive boosting neural networks for software defect prediction (2010)](http://www.researchgate.net/profile/Jun_Zheng4/publication/220214591_Cost-sensitive_boosting_neural_networks_for_software_defect_prediction/links/0912f51150c91e8dc6000000.pdf)
 
