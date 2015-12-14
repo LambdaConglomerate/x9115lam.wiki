@@ -1,3 +1,18 @@
+
+Ecological Inference Related papers:
+
+- [Local versus global lessons for defect prediction and effort estimation (2013) Menzies et al](http://ieeexplore.ieee.org.prox.lib.ncsu.edu/stamp/stamp.jsp?tp=&arnumber=6363444)
+
+- [Think Locally, Act Globally: Improving Defect and Effort Prediction Models (2012) Bettenburg et al](http://fearly.de/papers/bettenburg-msr2012.pdf)
+
+- [Class level fault prediction using software clustering (2013) Scanniello et al  Cited by 15](http://www2.unibas.it/gscanniello/ClusteringAndFaultPrediction/Class_Level_Fault_Prediction_Using_Software_Clustering/Home_files/ASE_2013_1.pdf)
+
+- [Dual Ecological Measures of Focus in Software Development (2013) Posnett et al cited by 31](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.303.4662&rep=rep1&type=pdf)
+
+- [How and why process metrics are better (2013) Rahman et al cited by 37](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.258.5024&rep=rep1&type=pdf)
+
+- [Method-level bug prediction (2012) Giger et al cited by 16](http://serg.aau.at/pub/MartinPinzger/Publications/Giger2012-methodlevel.pdf)
+
 [A systematic review of software fault prediction studies (2009)](http://www.researchgate.net/profile/Banu_Diri/publication/223639092_A_systematic_review_of_software_fault_prediction_studies/links/02e7e52b29366994e8000000.pdf)
 
 [Cost-sensitive boosting neural networks for software defect prediction (2010)](http://www.researchgate.net/profile/Jun_Zheng4/publication/220214591_Cost-sensitive_boosting_neural_networks_for_software_defect_prediction/links/0912f51150c91e8dc6000000.pdf)
