@@ -27,3 +27,6 @@ There seems to be almost a progression of papers that follow a similar formula o
 - [A systematic literature review on fault prediction performance in software engineering (2011) Cited by 209](https://ulir.ul.ie/bitstream/handle/10344/1772/2011_hall%20(a).pdf?sequence=2)
 
 - [Software fault prediction metrics: a systematic literature review (2013) Cited by 60](http://romisatriawahono.net/lecture/rm/survey/software%20engineering/Software%20Fault%20Defect%20Prediction/Radjenovic%20-%20Software%20fault%20prediction%20metrics%20-%202013.pdf)
+
+Why ROC curves suck for certain things, apparently (per Hall et al).  [An Artificial Immune System Approach for Fault Prediction in
+Object-Oriented Software](http://ieeexplore.ieee.org.prox.lib.ncsu.edu/stamp/stamp.jsp?tp=&arnumber=4272915)
