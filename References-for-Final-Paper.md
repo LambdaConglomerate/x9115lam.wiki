@@ -1,3 +1,7 @@
+Cross project related stuff:
+
+[Cross-project Defect Prediction
+A Large Scale Experiment on Data vs. Domain vs. Process](http://thomas-zimmermann.com/publications/files/zimmermann-esecfse-2009.pdf)
 
 Ecological Inference Related papers:
 
